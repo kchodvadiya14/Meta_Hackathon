@@ -1,0 +1,14 @@
+environment:
+  name: delivery-openenv
+  grid:
+    width: 8
+    height: 8
+    pickup: [0, 0]
+    dropoff: [7, 7]
+  obstacles:
+    - [3, 3]
+    - [3, 4]
+    - [4, 4]
+api:
+  prefix: /api
+  simulation_route: /simulate
